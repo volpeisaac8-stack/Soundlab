@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SoundLab</title>
+  <style>
+
+    body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    }
+
+    canvas {
+    width: 100%;
+    height: 300px;
+    display: block;
+    }
+
+    button, input {
+    width: 90%;
+    max-width: 300px;
+    margin: 8px;
+    padding: 10px;
+    font-size: 16px;
+    }
+
+    </style>
+</head>
+<body>
+
+<h1>SoundLab</h1>
+
+<input type="file" id="fileInput" accept="audio/*">
+
+
+<br><br>
+
+<button id="playBtn">Play</button>
+<button id="stopBtn">Stop</button>
+
+<br><br>
+
+<label>Bass Boost</label>
+<input
+  type="range"
+  id="bassSlider"
+  min="-30"
+  max="30"
+  value="0"
+/>
+
+<br><br>
+
+<label>Treble Boost</label>
+<input
+  type="range"
+  id="trebleSlider"
+  min="-30"
+  max="30"
+  value="0"
+/>
+<br><br>
+
+
+<label>Reverb</label>
+<input type="range" id="reverbSlider" min="0" max="100" value="0">
+
+<br><br>
+<label>Compression</label>
+<input type="range" id="compressorSlider" min="0" max="100" value="60">
+
+<br><br>
+<canvas
+  id="visualizer"
+  width="500"
+  height="300"
+></canvas>
+
+<br><br>
+<button onclick="window.location.href='songs.html'">
+  Choose Preloaded Songs 🎵
+</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>

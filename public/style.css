@@ -1,0 +1,16 @@
+<style>
+
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+canvas {
+  background: #111;
+  border: 1px solid white;
+  margin-top: 20px;
+}
+
+</style>

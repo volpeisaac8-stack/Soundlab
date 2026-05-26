@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Preloaded Songs</title>
+
+  <style>
+    body {
+      background: #0b0b10;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    .song {
+      background: #1a1a22;
+      margin: 10px auto;
+      padding: 12px;
+      width: 300px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .song:hover {
+      background: #2a2a35;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Preloaded Songs 🎵</h1>
+
+<button onclick="window.location.href='index.html'">
+  ← Back to SoundLab
+</button>
+
+<div id="songList"></div>
+
+<script src="playlist.js"></script>
+
+<script>
+  const container = document.getElementById("songList");
+
+  playlist.forEach(song => {
+    const div = document.createElement("div");
+    div.className = "song";
+    div.innerText = song.name;
+
+    div.onclick = () => {
+      localStorage.setItem("selectedSong", song.url);
+      window.location.href = "index.html";
+    };
+
+    container.appendChild(div);
+  });
+</script>
+
+</body>
+</html>
